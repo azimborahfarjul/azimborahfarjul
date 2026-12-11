@@ -78,12 +78,7 @@ ESP32 | TinyML | Sensors | Embedded Systems
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=azimborahfarjul&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
   <img src="https://streak-stats.demolab.com?user=azimborahfarjul&theme=tokyonight&hide_border=true" height="165"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=azimborahfarjul&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
 ---
