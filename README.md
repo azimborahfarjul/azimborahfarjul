@@ -1,49 +1,93 @@
 # Hi there, I'm Farjul! 👋
 
-### DSA | GenAI | IoT | Full-Stack Development
+<h3 align="center">DSA | GenAI | IoT | Full-Stack Development</h3>
 
-I'm an student passionate about problem-solving, software development, and exploring emerging technologies.
-
-I enjoy building projects, learning new technologies, and improving my programming skills.
+<p align="center">
+  Passionate student interested in problem-solving, software development, and emerging technologies.
+  <br/>
+  Learning, building projects, and improving every day! 🚀
+</p>
 
 ---
 
-### 🚀 What I'm Working On
+## 🚀 What I'm Working On
 
 - 🧠 **DSA:** Data Structures & Algorithms using C++ and competitive programming.
 - 🤖 **GenAI:** LLMs, RAG, LangChain, Hugging Face and Vector Databases.
 - 📡 **IoT & TinyML:** ESP32, sensors, embedded systems and ML-based activity recognition.
 - 🌐 **Web Development:** Next.js, React.js, Node.js and MongoDB.
 
-### 💻 Tech Stack
+---
 
-**Languages**
+## 💻 Tech Stack
 
-C++ | Python | JavaScript | TypeScript
+### Programming Languages
 
-**Web Development**
+<p>
+  <img src="https://skillicons.dev/icons?i=cpp,python,js,ts" />
+</p>
 
-React.js | Next.js | Node.js | Express.js | MongoDB
+### Web Development
 
-**Generative AI**
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,mongodb,html,css" />
+</p>
 
-LangChain | Hugging Face | ChromaDB | LLMs | RAG
+### Generative AI & Machine Learning
 
-**IoT & Machine Learning**
+LangChain | Hugging Face | ChromaDB | LLMs | RAG | Scikit-learn | NumPy | Pandas
 
-ESP32 | Arduino | TinyML | Scikit-learn | NumPy | Pandas
+### IoT & Embedded Systems
 
-**Tools**
+<p>
+  <img src="https://skillicons.dev/icons?i=arduino,raspberrypi" />
+</p>
 
-Git | GitHub | VS Code | Arduino IDE
+ESP32 | TinyML | Sensors | Embedded Systems
+
+### Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
+</p>
 
 ---
 
-### 📊 GitHub Statistics
+## 🏆 Competitive Programming
 
-![GitHub Streak](https://streak-stats.demolab.com?user=azimborahfarjul&theme=tokyonight&hide_border=true)
+<p align="center">
+  <a href="https://leetcode.com/u/wSFT6mdQwY/">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+  </a>
+  <a href="https://atcoder.jp/users/farju">
+    <img src="https://img.shields.io/badge/AtCoder-222222?style=for-the-badge&logo=atcoder&logoColor=white" />
+  </a>
+  <a href="https://cses.fi/user/391803">
+    <img src="https://img.shields.io/badge/CSES-00599C?style=for-the-badge&logo=codeforces&logoColor=white" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://leetcode.com/u/wSFT6mdQwY/">
+    <img src="https://leetcard.jacoblin.cool/wSFT6mdQwY?theme=dark&font=Baloo_2&ext=heatmap" alt="LeetCode Statistics" />
+  </a>
+</p>
 
 ---
-Feel free to explore my repositories and follow my learning journey!
 
-**Keep Learning. Keep Building. Keep Growing.** 🚀
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=azimborahfarjul&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
+  <img src="https://streak-stats.demolab.com?user=azimborahfarjul&theme=tokyonight&hide_border=true" height="165"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=azimborahfarjul&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+<p align="center">
+  <b>Keep Learning. Keep Building. Keep Growing. 🚀</b>
+</p>
