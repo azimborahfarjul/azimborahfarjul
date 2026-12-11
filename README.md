@@ -41,8 +41,6 @@ Git | GitHub | VS Code | Arduino IDE
 
 ### 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=azimborahfarjul&show_icons=true&theme=tokyonight&hide_border=true)
-
 ![GitHub Streak](https://streak-stats.demolab.com?user=azimborahfarjul&theme=tokyonight&hide_border=true)
 
 ---
